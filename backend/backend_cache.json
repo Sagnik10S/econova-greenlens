@@ -1,0 +1,2203 @@
+{
+  "8a11eeb9997bf60c6ba8333348fa59413d15a6a833e0abe27bea10233dedc6ab": {
+    "productName": "Disposable Paper Cups (Pack of 100)",
+    "category": "Disposable Tableware",
+    "materialType": "Paper with Polyethylene (PE) Lining",
+    "estimatedPriceINR": 150,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 3,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Clay Kulhads (Pack of 50)",
+        "material": "Natural Terracotta Clay",
+        "estimatedPriceINR": 120,
+        "alternativeType": "budget",
+        "reason": "100% biodegradable and natural clay cups that support local potters and leave zero chemical waste."
+      },
+      {
+        "name": "Stainless Steel Tumbler (Single)",
+        "material": "Food-grade Stainless Steel",
+        "estimatedPriceINR": 150,
+        "alternativeType": "balanced",
+        "reason": "Highly durable, infinitely reusable, and completely eliminates the need for disposable cups."
+      },
+      {
+        "name": "Borosilicate Glass Travel Mug with Cork Grip",
+        "material": "Borosilicate Glass and Natural Cork",
+        "estimatedPriceINR": 499,
+        "alternativeType": "eco",
+        "reason": "A premium, aesthetically pleasing reusable travel mug made of non-toxic glass and biodegradable cork."
+      }
+    ]
+  },
+  "2b21ad8974f5926a4aff27d4b74012a89219ea79fe719228700c38d3cd739192": {
+    "productName": "Single-use Plastic Carry Bag (Green)",
+    "category": "Packaging & Bags",
+    "materialType": "LDPE Plastic",
+    "estimatedPriceINR": 5,
+    "reusabilityScore": 2,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Paper Bag",
+        "material": "Kraft Paper",
+        "estimatedPriceINR": 10,
+        "alternativeType": "budget",
+        "reason": "An affordable, biodegradable alternative widely adopted by Indian retailers to completely avoid plastic waste."
+      },
+      {
+        "name": "Reusable Cotton Tote Bag",
+        "material": "Natural Cotton",
+        "estimatedPriceINR": 50,
+        "alternativeType": "balanced",
+        "reason": "Highly durable, machine-washable, and reusable hundreds of times, making it a very practical daily shopping companion."
+      },
+      {
+        "name": "Heavy-duty Jute Shopping Bag",
+        "material": "Golden Jute Fiber",
+        "estimatedPriceINR": 120,
+        "alternativeType": "eco",
+        "reason": "A premium, highly sustainable choice made from eco-friendly Indian jute, offering exceptional strength, durability, and complete biodegradability."
+      }
+    ]
+  },
+  "4aa03819baeccd01af337da74f94109b4c4a108e4d6fafb72c5a5c29d0a75e03": {
+    "productName": "Single-use Coffee Cup",
+    "category": "Food Service Tableware",
+    "materialType": "Polyethylene-coated Paper",
+    "estimatedPriceINR": 15.0,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 4,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Clay Kulhad Cup",
+        "material": "Natural Clay",
+        "estimatedPriceINR": 10.0,
+        "alternativeType": "budget",
+        "reason": "Extremely cheap, traditional, and 100% biodegradable clay cup."
+      },
+      {
+        "name": "Ceramic Mug",
+        "material": "Ceramic",
+        "estimatedPriceINR": 100.0,
+        "alternativeType": "balanced",
+        "reason": "Durable, reusable thousands of times, and perfect for office/home use."
+      },
+      {
+        "name": "Stainless Steel Tumbler",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Insulated, extremely long-lasting, and highly sustainable premium carry option."
+      }
+    ]
+  },
+  "771f2f3de0d5ca56a7ea8689d2a2f4c8db571508f3782825edc1d01e1145e981": {
+    "productName": "Pepsi 250ml Plastic Bottle",
+    "category": "Beverages",
+    "materialType": "PET Plastic",
+    "estimatedPriceINR": 10,
+    "reusabilityScore": 2,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 7,
+    "ecoAlternatives": [
+      {
+        "name": "Pepsi in Returnable Glass Bottle (RGB)",
+        "material": "Glass",
+        "estimatedPriceINR": 10,
+        "alternativeType": "budget",
+        "reason": "Returnable glass bottles are sterilized and reused up to 30 times by the manufacturer, eliminating single-use plastic waste entirely at the same price point."
+      },
+      {
+        "name": "Pepsi Aluminum Can",
+        "material": "Aluminum",
+        "estimatedPriceINR": 30,
+        "alternativeType": "balanced",
+        "reason": "Aluminum cans have a significantly higher recycling rate in India compared to plastic bottles, helping circular economy efforts."
+      },
+      {
+        "name": "Homemade Drink in a Reusable Stainless Steel Bottle",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 350,
+        "alternativeType": "eco",
+        "reason": "An ultra-durable, lifetime-use stainless steel bottle filled with home-brewed beverages completely eliminates packaging waste and reduces carbon footprint from industrial transport."
+      }
+    ]
+  },
+  "847f3442e34d8e8618e9664125ae508607ab48fd86f8a3690a12ff03ee4f1ba9": {
+    "productName": "Silicone Mobile Cover",
+    "category": "Mobile Accessories",
+    "materialType": "Silicone",
+    "estimatedPriceINR": 299,
+    "reusabilityScore": 8,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Biodegradable Wheat Straw Case",
+        "material": "Wheat Straw and Bioplastic",
+        "estimatedPriceINR": 249,
+        "alternativeType": "budget",
+        "reason": "An affordable alternative made from agricultural byproduct (wheat straw) mixed with bioplastics, reducing plastic waste at a lower price point."
+      },
+      {
+        "name": "Plant-Based Compostable Case",
+        "material": "PLA and Bamboo Fiber",
+        "estimatedPriceINR": 599,
+        "alternativeType": "balanced",
+        "reason": "Provides excellent drop protection and durability while being 100% compostable in residential composting setups within a few months."
+      },
+      {
+        "name": "Handcrafted Cork and Wood Case",
+        "material": "Natural Cork and FSC Wood",
+        "estimatedPriceINR": 1499,
+        "alternativeType": "eco",
+        "reason": "A premium, stylish, and highly sustainable option made from renewable cork and sustainably sourced wood, minimizing carbon footprint and plastic usage entirely."
+      }
+    ]
+  },
+  "123719a3cd55dc23143a79577a8e0be2ccb929b2fe00ca01a963907f5f011a7c": {
+    "productName": "Single-use PET Plastic Water Bottle (1 Litre)",
+    "category": "Drinkware",
+    "materialType": "PET Plastic",
+    "estimatedPriceINR": 20,
+    "reusabilityScore": 2,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Paper-based Water Carton",
+        "material": "Recyclable Paperboard",
+        "estimatedPriceINR": 40,
+        "alternativeType": "budget",
+        "reason": "An affordable alternative that significantly reduces plastic waste by using FSC-certified paperboard, resulting in a much lower carbon footprint."
+      },
+      {
+        "name": "Stainless Steel Water Bottle",
+        "material": "Grade 304 Stainless Steel",
+        "estimatedPriceINR": 250,
+        "alternativeType": "balanced",
+        "reason": "Highly durable, safe, and infinitely recyclable. Represents the best balance of cost, longevity, and environmental benefit for daily use."
+      },
+      {
+        "name": "Natural Bamboo Water Bottle",
+        "material": "Organic Bamboo",
+        "estimatedPriceINR": 450,
+        "alternativeType": "eco",
+        "reason": "100% biodegradable, sustainably harvested, and handcrafted by local artisans. It leaves zero chemical residue and has a near-zero carbon footprint."
+      }
+    ]
+  },
+  "3adcc2026b433f3ecfcd73d8934e9ca4ef93e0ff55e86fba43bd65fe96b0c019": {
+    "productName": "Rubber Band",
+    "category": "General Goods",
+    "materialType": "Mixed Synthetics",
+    "estimatedPriceINR": 100.0,
+    "reusabilityScore": 4,
+    "biodegradabilityScore": 2,
+    "carbonImpactScore": 5,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Rubber Band",
+        "material": "Recycled / Organic Materials",
+        "estimatedPriceINR": 80.0,
+        "alternativeType": "budget",
+        "reason": "Affordable alternative made using sustainable, carbon-neutral manufacturing processes."
+      },
+      {
+        "name": "Eco-friendly Rubber Band",
+        "material": "Recycled / Organic Materials",
+        "estimatedPriceINR": 150.0,
+        "alternativeType": "balanced",
+        "reason": "Balanced alternative offering high sustainability at a moderate price."
+      },
+      {
+        "name": "Premium Organic Rubber Band",
+        "material": "Organic / Premium Restored",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Premium eco option focusing on maximum longevity and biological breakdown."
+      }
+    ]
+  },
+  "f64e4e1b08a0a2987c0757c1390282397134fa3bd4cfef765a6b02045d7e0258": {
+    "productName": "Jute String",
+    "category": "Packaging & Gardening Supplies",
+    "materialType": "Natural Jute Fiber",
+    "estimatedPriceINR": 80,
+    "reusabilityScore": 6,
+    "biodegradabilityScore": 10,
+    "carbonImpactScore": 2,
+    "ecoAlternatives": [
+      {
+        "name": "Coir Rope",
+        "material": "Coconut Coir Fiber",
+        "estimatedPriceINR": 40,
+        "alternativeType": "budget",
+        "reason": "Extremely affordable and abundantly available in India, repurposed from coconut husk waste with minimal processing."
+      },
+      {
+        "name": "Natural Cotton Twine",
+        "material": "Unbleached Cotton",
+        "estimatedPriceINR": 120,
+        "alternativeType": "balanced",
+        "reason": "Softer, stronger, and more durable than jute, allowing for multiple reuses in packaging and crafts before safely biodegrade."
+      },
+      {
+        "name": "Organic Hemp Twine",
+        "material": "Hemp Fiber",
+        "estimatedPriceINR": 350,
+        "alternativeType": "eco",
+        "reason": "Highly sustainable crop requiring very little water and no pesticides, yielding a premium, exceptionally strong, and mildew-resistant twine."
+      }
+    ]
+  },
+  "2ea85d70b306ea99fb21760281f0aaf0c94e6d45dd0acff5a81f75e306ddd725": {
+    "productName": "Single-use PET Plastic Bottle",
+    "category": "Beverage Packaging",
+    "materialType": "PET Plastic",
+    "estimatedPriceINR": 40,
+    "reusabilityScore": 2,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 7,
+    "ecoAlternatives": [
+      {
+        "name": "Returnable Glass Bottle",
+        "material": "Glass",
+        "estimatedPriceINR": 20,
+        "alternativeType": "budget",
+        "reason": "Glass is infinitely recyclable, and reusable glass bottles in local deposit-return systems dramatically lower plastic waste."
+      },
+      {
+        "name": "Reusable Stainless Steel Water Bottle",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 299,
+        "alternativeType": "balanced",
+        "reason": "Extremely durable, food-safe, and highly reusable for years, completely eliminating the need for daily single-use plastic bottles."
+      },
+      {
+        "name": "Terracotta Earthen Water Bottle",
+        "material": "Clay",
+        "estimatedPriceINR": 350,
+        "alternativeType": "eco",
+        "reason": "100% natural and biodegradable earthen bottle handcrafted by local artisans, offering plastic-free cooling and safe hydration."
+      }
+    ]
+  },
+  "443209308a491ae20917d96a8e724ebd6382714c929a5565ea4b52991b58cc0d": {
+    "productName": "Standard Plastic Computer Mouse",
+    "category": "Computer Peripherals",
+    "materialType": "ABS Plastic and Electronics",
+    "estimatedPriceINR": 499,
+    "reusabilityScore": 7,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 7,
+    "ecoAlternatives": [
+      {
+        "name": "Dell Eco-Loop Wireless Mouse",
+        "material": "Post-Consumer Recycled Plastic (PCR)",
+        "estimatedPriceINR": 999,
+        "alternativeType": "budget",
+        "reason": "Made with 65% post-consumer recycled plastic, reducing the demand for virgin plastic at an affordable entry price."
+      },
+      {
+        "name": "Logitech Pebble M350 (Eco-edition)",
+        "material": "Certified Recycled Plastic",
+        "estimatedPriceINR": 1495,
+        "alternativeType": "balanced",
+        "reason": "Constructed with up to 74% certified recycled plastic, carbon-neutral certified, and offers long battery life to reduce battery waste."
+      },
+      {
+        "name": "Oakywood Handmade Bamboo Wireless Mouse",
+        "material": "Natural Bamboo and Biodegradable PLA",
+        "estimatedPriceINR": 2499,
+        "alternativeType": "eco",
+        "reason": "An aesthetic, premium option made with a biodegradable and renewable bamboo shell, minimizing plastic footprint and carbon impact."
+      }
+    ]
+  },
+  "4d0d9dfc6997e225f39c4d053e68e217b93644c5bb3760c64f728fec4cbaa891": {
+    "productName": "Plastic Water Bottle",
+    "category": "Kitchenware & Accessories",
+    "materialType": "PET (Polyethylene Terephthalate)",
+    "estimatedPriceINR": 50,
+    "reusabilityScore": 3,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 7,
+    "ecoAlternatives": [
+      {
+        "name": "Glass Water Bottle",
+        "material": "Borosilicate Glass",
+        "estimatedPriceINR": 120,
+        "alternativeType": "budget",
+        "reason": "An affordable step up from plastic; it is infinitely recyclable, safe for health, and does not leach chemicals."
+      },
+      {
+        "name": "Stainless Steel Water Bottle",
+        "material": "Food-grade Stainless Steel",
+        "estimatedPriceINR": 350,
+        "alternativeType": "balanced",
+        "reason": "Offers the best balance of durability and cost. It is virtually indestructible, highly recyclable, and suitable for daily commute."
+      },
+      {
+        "name": "Terracotta Clay Bottle",
+        "material": "Natural Clay",
+        "estimatedPriceINR": 250,
+        "alternativeType": "eco",
+        "reason": "100% biodegradable and organic. It naturally cools water through evaporation and has a minimal carbon footprint during handcrafted production."
+      }
+    ]
+  },
+  "5d63e407f4d719f9deeec5b6f129295709385701da14efa8d22442c7eeaa6c8d": {
+    "productName": "Rubber Band ",
+    "category": "General Goods",
+    "materialType": "Mixed Synthetics",
+    "estimatedPriceINR": 100.0,
+    "reusabilityScore": 4,
+    "biodegradabilityScore": 2,
+    "carbonImpactScore": 5,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Rubber Band ",
+        "material": "Recycled / Organic Materials",
+        "estimatedPriceINR": 80.0,
+        "alternativeType": "budget",
+        "reason": "Affordable alternative made using sustainable, carbon-neutral manufacturing processes."
+      },
+      {
+        "name": "Eco-friendly Rubber Band ",
+        "material": "Recycled / Organic Materials",
+        "estimatedPriceINR": 150.0,
+        "alternativeType": "balanced",
+        "reason": "Balanced alternative offering high sustainability at a moderate price."
+      },
+      {
+        "name": "Premium Organic Rubber Band ",
+        "material": "Organic / Premium Restored",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Premium eco option focusing on maximum longevity and biological breakdown."
+      }
+    ]
+  },
+  "591499d030f43e2fdf71d80f0e887b8d9fa37b26e3f33d726af5867820f0dd8c": {
+    "productName": "Silicone Phone Cover",
+    "category": "Mobile Accessories",
+    "materialType": "Silicone",
+    "estimatedPriceINR": 350,
+    "reusabilityScore": 8,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled TPU Phone Case",
+        "material": "Recycled Thermoplastic Polyurethane",
+        "estimatedPriceINR": 249,
+        "alternativeType": "budget",
+        "reason": "An affordable alternative made from post-consumer recycled plastics, reducing virgin plastic production and keeping waste out of Indian landfills."
+      },
+      {
+        "name": "Wheat Straw Biodegradable Case",
+        "material": "Wheat Straw and PLA Bioplastic",
+        "estimatedPriceINR": 599,
+        "alternativeType": "balanced",
+        "reason": "A highly durable, mid-range option made from agricultural waste (wheat straw) mixed with biodegradable starches. It is compostable and has a significantly lower carbon footprint."
+      },
+      {
+        "name": "Premium Cork Phone Case",
+        "material": "Natural Cork and Biodegradable Polymer",
+        "estimatedPriceINR": 1199,
+        "alternativeType": "eco",
+        "reason": "A premium, aesthetically unique, and ultra-sustainable choice. Cork is harvested without cutting down trees, is naturally shock-absorbent, and biodegrades completely at the end of its life."
+      }
+    ]
+  },
+  "f55377f697908da99d1bbf2766fee0cc90ab72251b149428f832b8b480547df1": {
+    "productName": "From Second Year Computer Science",
+    "category": "General Goods",
+    "materialType": "Mixed Synthetics",
+    "estimatedPriceINR": 100.0,
+    "reusabilityScore": 4,
+    "biodegradabilityScore": 2,
+    "carbonImpactScore": 5,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled From Second Year Computer Science",
+        "material": "Recycled / Organic Materials",
+        "estimatedPriceINR": 80.0,
+        "alternativeType": "budget",
+        "reason": "Affordable alternative made using sustainable, carbon-neutral manufacturing processes."
+      },
+      {
+        "name": "Eco-friendly From Second Year Computer Science",
+        "material": "Recycled / Organic Materials",
+        "estimatedPriceINR": 150.0,
+        "alternativeType": "balanced",
+        "reason": "Balanced alternative offering high sustainability at a moderate price."
+      },
+      {
+        "name": "Premium Organic From Second Year Computer Science",
+        "material": "Organic / Premium Restored",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Premium eco option focusing on maximum longevity and biological breakdown."
+      }
+    ]
+  },
+  "318e630add3b44be8160c5270dec80ca642888a8dbfd1f6a8c3d957e01e73792": {
+    "productName": "Pen ",
+    "category": "General Goods",
+    "materialType": "Mixed Synthetics",
+    "estimatedPriceINR": 100.0,
+    "reusabilityScore": 4,
+    "biodegradabilityScore": 2,
+    "carbonImpactScore": 5,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Pen ",
+        "material": "Recycled / Organic Materials",
+        "estimatedPriceINR": 80.0,
+        "alternativeType": "budget",
+        "reason": "Affordable alternative made using sustainable, carbon-neutral manufacturing processes."
+      },
+      {
+        "name": "Eco-friendly Pen ",
+        "material": "Recycled / Organic Materials",
+        "estimatedPriceINR": 150.0,
+        "alternativeType": "balanced",
+        "reason": "Balanced alternative offering high sustainability at a moderate price."
+      },
+      {
+        "name": "Premium Organic Pen ",
+        "material": "Organic / Premium Restored",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Premium eco option focusing on maximum longevity and biological breakdown."
+      }
+    ]
+  },
+  "027b87aa984697eea4c4ea14719389d63b139d4b9f7877b346e2dcb04572dd01": {
+    "productName": "Plastic Shopping Bag",
+    "category": "Shopping Bag",
+    "materialType": "LDPE Plastic",
+    "estimatedPriceINR": 5.0,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 7,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Paper Bag",
+        "material": "Recycled Kraft Paper",
+        "estimatedPriceINR": 10.0,
+        "alternativeType": "budget",
+        "reason": "Very cheap, biodegradable, and made from 100% recycled paper fibers."
+      },
+      {
+        "name": "Jute Shopping Bag",
+        "material": "Jute Fiber",
+        "estimatedPriceINR": 80.0,
+        "alternativeType": "balanced",
+        "reason": "Strong, natural plant fiber, reusable for years, and highly biodegradable."
+      },
+      {
+        "name": "Cotton Canvas Tote Bag",
+        "material": "Cotton Canvas",
+        "estimatedPriceINR": 150.0,
+        "alternativeType": "eco",
+        "reason": "Washable, aesthetic, premium durability, and reusable for a lifetime."
+      }
+    ]
+  },
+  "7a9530b3158985639a229a4fa099976d93c345cec35fe407162bb3bd0b4200c2": {
+    "productName": "Plastic Shopping Bag",
+    "category": "Shopping Bag",
+    "materialType": "LDPE Plastic",
+    "estimatedPriceINR": 5.0,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 7,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Paper Bag",
+        "material": "Recycled Kraft Paper",
+        "estimatedPriceINR": 10.0,
+        "alternativeType": "budget",
+        "reason": "Very cheap, biodegradable, and made from 100% recycled paper fibers."
+      },
+      {
+        "name": "Jute Shopping Bag",
+        "material": "Jute Fiber",
+        "estimatedPriceINR": 80.0,
+        "alternativeType": "balanced",
+        "reason": "Strong, natural plant fiber, reusable for years, and highly biodegradable."
+      },
+      {
+        "name": "Cotton Canvas Tote Bag",
+        "material": "Cotton Canvas",
+        "estimatedPriceINR": 150.0,
+        "alternativeType": "eco",
+        "reason": "Washable, aesthetic, premium durability, and reusable for a lifetime."
+      }
+    ]
+  },
+  "f7128f03e63384070066cf9bebd10d6c9f79675febc9514464f21199ffbd32bc": {
+    "productName": "Disposable Plastic Cutlery",
+    "category": "Tableware",
+    "materialType": "Polystyrene Plastic",
+    "estimatedPriceINR": 5.0,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Birchwood Disposable Spoon",
+        "material": "Birch Wood",
+        "estimatedPriceINR": 10.0,
+        "alternativeType": "budget",
+        "reason": "Compostable, chemical-free, and breaks down naturally in weeks."
+      },
+      {
+        "name": "Reusable Bamboo Spoon",
+        "material": "Natural Bamboo",
+        "estimatedPriceINR": 45.0,
+        "alternativeType": "balanced",
+        "reason": "Reusable, lightweight, biodegradable, and highly portable."
+      },
+      {
+        "name": "Stainless Steel Spoon Set",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 180.0,
+        "alternativeType": "eco",
+        "reason": "Dishwasher-safe, infinitely reusable, and extremely durable premium alternative."
+      }
+    ]
+  },
+  "4babcbbd6f118821bd225cd83d2bd124e9da05b83b0afe62e49c3136356b36f6": {
+    "productName": "Single-use Coffee Cup",
+    "category": "Food Service Tableware",
+    "materialType": "Polyethylene-coated Paper",
+    "estimatedPriceINR": 15.0,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 4,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Clay Kulhad Cup",
+        "material": "Natural Clay",
+        "estimatedPriceINR": 10.0,
+        "alternativeType": "budget",
+        "reason": "Extremely cheap, traditional, and 100% biodegradable clay cup."
+      },
+      {
+        "name": "Ceramic Mug",
+        "material": "Ceramic",
+        "estimatedPriceINR": 100.0,
+        "alternativeType": "balanced",
+        "reason": "Durable, reusable thousands of times, and perfect for office/home use."
+      },
+      {
+        "name": "Stainless Steel Tumbler",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Insulated, extremely long-lasting, and highly sustainable premium carry option."
+      }
+    ]
+  },
+  "513778c6cbcca61a5d332a1f74f67b511556b2e4c00e584ff536e3c4d7905f4d": {
+    "productName": "Single-Use Plastic Water Bottle",
+    "category": "Beverage Packaging",
+    "materialType": "PET Plastic",
+    "estimatedPriceINR": 20,
+    "reusabilityScore": 2,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 7,
+    "ecoAlternatives": [
+      {
+        "name": "Single-Wall Stainless Steel Water Bottle",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 180,
+        "alternativeType": "budget",
+        "reason": "Highly durable and infinitely recyclable. An affordable one-time investment that replaces thousands of single-use plastic bottles."
+      },
+      {
+        "name": "Borosilicate Glass Bottle with Sleeve",
+        "material": "Borosilicate Glass",
+        "estimatedPriceINR": 399,
+        "alternativeType": "balanced",
+        "reason": "Chemical-free, does not alter taste, and offers excellent durability with a protective silicone sleeve. Great balance of health, price, and sustainability."
+      },
+      {
+        "name": "Handcrafted Natural Bamboo Water Bottle",
+        "material": "Organic Bamboo",
+        "estimatedPriceINR": 550,
+        "alternativeType": "eco",
+        "reason": "100% biodegradable and handmade from sustainable bamboo forests in India. Completely plastic-free and has a near-zero carbon footprint."
+      }
+    ]
+  },
+  "39fd5c6ee43ee9c926ab91d2935c343c3c6eeb8db40a9719840c721d8da7a574": {
+    "productName": "Silicone Mobile Cover",
+    "category": "Mobile Accessories",
+    "materialType": "TPU/Silicone",
+    "estimatedPriceINR": 299,
+    "reusabilityScore": 8,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Plastic Phone Case",
+        "material": "Recycled TPU",
+        "estimatedPriceINR": 249,
+        "alternativeType": "budget",
+        "reason": "Made from post-consumer recycled plastic waste, preventing plastic from reaching landfills at an affordable price point."
+      },
+      {
+        "name": "Wheat Straw Compostable Case",
+        "material": "Wheat Straw and PBAT Bioplastic",
+        "estimatedPriceINR": 549,
+        "alternativeType": "balanced",
+        "reason": "Crafted from renewable agricultural waste (wheat straw), this case is fully biodegradable under composting conditions while maintaining excellent durability."
+      },
+      {
+        "name": "Premium Bamboo Wooden Case",
+        "material": "Natural Bamboo",
+        "estimatedPriceINR": 1199,
+        "alternativeType": "eco",
+        "reason": "Crafted from highly sustainable, rapidly renewable natural bamboo, offering premium aesthetic appeal, high durability, and minimal environmental footprint."
+      }
+    ]
+  },
+  "0e75e6819092c87569b5b69d0e3a0ffabd1fbcb84d2ef60eb546546d40aa1742": {
+    "productName": "Plastic Shopping Bag",
+    "category": "Shopping Bag",
+    "materialType": "LDPE Plastic",
+    "estimatedPriceINR": 5.0,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 7,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Paper Bag",
+        "material": "Recycled Kraft Paper",
+        "estimatedPriceINR": 10.0,
+        "alternativeType": "budget",
+        "reason": "Very cheap, biodegradable, and made from 100% recycled paper fibers."
+      },
+      {
+        "name": "Jute Shopping Bag",
+        "material": "Jute Fiber",
+        "estimatedPriceINR": 80.0,
+        "alternativeType": "balanced",
+        "reason": "Strong, natural plant fiber, reusable for years, and highly biodegradable."
+      },
+      {
+        "name": "Cotton Canvas Tote Bag",
+        "material": "Cotton Canvas",
+        "estimatedPriceINR": 150.0,
+        "alternativeType": "eco",
+        "reason": "Washable, aesthetic, premium durability, and reusable for a lifetime."
+      }
+    ]
+  },
+  "65d1e3f304a06688eec9177ed372fd522eedc4c006a4800938019a14af4165c6": {
+    "productName": "Jute Bag",
+    "category": "Shopping Bag",
+    "materialType": "LDPE Plastic",
+    "estimatedPriceINR": 5.0,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 7,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Paper Bag",
+        "material": "Recycled Kraft Paper",
+        "estimatedPriceINR": 10.0,
+        "alternativeType": "budget",
+        "reason": "Very cheap, biodegradable, and made from 100% recycled paper fibers."
+      },
+      {
+        "name": "Jute Shopping Bag",
+        "material": "Jute Fiber",
+        "estimatedPriceINR": 80.0,
+        "alternativeType": "balanced",
+        "reason": "Strong, natural plant fiber, reusable for years, and highly biodegradable."
+      },
+      {
+        "name": "Cotton Canvas Tote Bag",
+        "material": "Cotton Canvas",
+        "estimatedPriceINR": 150.0,
+        "alternativeType": "eco",
+        "reason": "Washable, aesthetic, premium durability, and reusable for a lifetime."
+      }
+    ]
+  },
+  "0890b1bda8f02bd4d64f7e66554e59e87122239b530df0615cc428e4e0c99d61": {
+    "productName": "Steel Bottle",
+    "category": "Beverage Container",
+    "materialType": "PET Plastic",
+    "estimatedPriceINR": 20.0,
+    "reusabilityScore": 2,
+    "biodegradabilityScore": 2,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Plastic Bottle",
+        "material": "RPET Plastic",
+        "estimatedPriceINR": 40.0,
+        "alternativeType": "budget",
+        "reason": "Affordable alternative made from recycled materials, reducing virgin plastic demand."
+      },
+      {
+        "name": "Glass Water Bottle",
+        "material": "Glass",
+        "estimatedPriceINR": 120.0,
+        "alternativeType": "balanced",
+        "reason": "Highly reusable, non-toxic, and infinitely recyclable at a moderate price."
+      },
+      {
+        "name": "Steel Water Bottle",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Ultimate durability and reuse lifespan; completely eliminates single-use bottle consumption."
+      }
+    ]
+  },
+  "225645c6fe65b25e5466c2d60805719629f0063cac95b1d87101710836e36952": {
+    "productName": "Plastic Shopping Bag",
+    "category": "Shopping Bag",
+    "materialType": "LDPE Plastic",
+    "estimatedPriceINR": 5.0,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 7,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Paper Bag",
+        "material": "Recycled Kraft Paper",
+        "estimatedPriceINR": 10.0,
+        "alternativeType": "budget",
+        "reason": "Very cheap, biodegradable, and made from 100% recycled paper fibers."
+      },
+      {
+        "name": "Jute Shopping Bag",
+        "material": "Jute Fiber",
+        "estimatedPriceINR": 80.0,
+        "alternativeType": "balanced",
+        "reason": "Strong, natural plant fiber, reusable for years, and highly biodegradable."
+      },
+      {
+        "name": "Cotton Canvas Tote Bag",
+        "material": "Cotton Canvas",
+        "estimatedPriceINR": 150.0,
+        "alternativeType": "eco",
+        "reason": "Washable, aesthetic, premium durability, and reusable for a lifetime."
+      }
+    ]
+  },
+  "eddc05d5b3860b1488f7056dea92fc15f29181593c5065c7bc080a7711f42d8d": {
+    "productName": "Single-use Plastic Carry Bag",
+    "category": "Packaging & Bags",
+    "materialType": "Polyethylene (HDPE/LDPE)",
+    "estimatedPriceINR": 2,
+    "reusabilityScore": 2,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Kraft Paper Bag",
+        "material": "Recycled Kraft Paper",
+        "estimatedPriceINR": 5,
+        "alternativeType": "budget",
+        "reason": "Highly affordable, biodegradable, and easily recyclable, making it an excellent low-cost immediate replacement for lightweight plastic bags."
+      },
+      {
+        "name": "Reusable Cotton Tote Bag",
+        "material": "Canvas Cotton",
+        "estimatedPriceINR": 40,
+        "alternativeType": "balanced",
+        "reason": "Offers an excellent balance of durability and price. It can be washed and reused hundreds of times, drastically reducing single-use waste."
+      },
+      {
+        "name": "Heavy-Duty Jute Shopping Bag",
+        "material": "Natural Jute Fiber",
+        "estimatedPriceINR": 120,
+        "alternativeType": "eco",
+        "reason": "A premium, highly durable, and 100% biodegradable option. Jute has a very low carbon footprint to cultivate and provides exceptional load-bearing strength for long-term reuse."
+      }
+    ]
+  },
+  "a07e5124cca58888971eba14832d30972c8f362c8236fe35c9b1a776b2cfa354": {
+    "productName": "Printed Plastic Mobile Phone Case",
+    "category": "Mobile Accessories",
+    "materialType": "Polycarbonate and TPU Plastic",
+    "estimatedPriceINR": 349,
+    "reusabilityScore": 6,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Wheat Straw Eco-Friendly Phone Case",
+        "material": "Wheat Straw and Bioplastic",
+        "estimatedPriceINR": 299,
+        "alternativeType": "budget",
+        "reason": "Affordable and completely biodegradable, made from agricultural byproducts reducing waste."
+      },
+      {
+        "name": "Recycled TPU Protective Case",
+        "material": "100% Recycled Polyurethane",
+        "estimatedPriceINR": 599,
+        "alternativeType": "balanced",
+        "reason": "Offers robust protection similar to virgin plastic cases but utilizes post-consumer waste, lowering carbon footprint."
+      },
+      {
+        "name": "Sustainably Sourced Cork Phone Case",
+        "material": "Natural Cork and Biodegradable PLA",
+        "estimatedPriceINR": 1199,
+        "alternativeType": "eco",
+        "reason": "A premium, stylish, and fully compostable option made from renewable natural cork oak bark."
+      }
+    ]
+  },
+  "4811f71d77d56f246a59d53b7efb51df40b2e7f59f43ace199cb6d567323fe90": {
+    "productName": "Sporty Quartz Wristwatch",
+    "category": "Fashion Accessories",
+    "materialType": "Resin, Stainless Steel, and Glass",
+    "estimatedPriceINR": 3500,
+    "reusabilityScore": 8,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Bamboo Quartz Watch with Cork Strap",
+        "material": "Bamboo and Cork",
+        "estimatedPriceINR": 1500,
+        "alternativeType": "budget",
+        "reason": "An affordable alternative made from fast-growing bamboo and biodegradable cork, significantly reducing synthetic plastic waste."
+      },
+      {
+        "name": "Solar Powered Watch with Recycled Plastic Strap",
+        "material": "Recycled PET and Solar Cell",
+        "estimatedPriceINR": 3500,
+        "alternativeType": "balanced",
+        "reason": "Eliminates the need for disposable battery replacements by utilizing solar energy, with a body made from recycled ocean plastics."
+      },
+      {
+        "name": "Premium Automatic Mechanical Wooden Watch",
+        "material": "FSC-Certified Hardwood & Stainless Steel",
+        "estimatedPriceINR": 8500,
+        "alternativeType": "eco",
+        "reason": "A luxury, battery-free watch powered entirely by hand movement. Housed in sustainably harvested natural wood, minimizing electronic waste completely."
+      }
+    ]
+  },
+  "6a5bc0e81c15b9ee47f5f560fb657a529139a260b21c515e3ea6cc5fca6e6be4": {
+    "productName": "Stainless Steel Water Bottle",
+    "category": "Kitchenware & Bottles",
+    "materialType": "Stainless Steel",
+    "estimatedPriceINR": 450,
+    "reusabilityScore": 10,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 4,
+    "ecoAlternatives": [
+      {
+        "name": "Terracotta Clay Water Bottle",
+        "material": "Clay",
+        "estimatedPriceINR": 250,
+        "alternativeType": "budget",
+        "reason": "An affordable, traditional option that naturally cools water and is 100% biodegradable and compostable."
+      },
+      {
+        "name": "Copper Water Bottle",
+        "material": "Copper",
+        "estimatedPriceINR": 699,
+        "alternativeType": "balanced",
+        "reason": "Provides a great balance of longevity, health benefits (antimicrobial properties), and complete recyclability."
+      },
+      {
+        "name": "Bamboo Water Bottle",
+        "material": "Organic Bamboo",
+        "estimatedPriceINR": 950,
+        "alternativeType": "eco",
+        "reason": "A premium sustainable option made from fast-growing, highly renewable organic bamboo, minimizing carbon footprint."
+      }
+    ]
+  },
+  "d53b30da1d840f27e17377a483d5d9c9a8404dc829c650cba21640d6db002037": {
+    "productName": "Personalized Insulated Stainless Steel Water Bottle",
+    "category": "Kitchen & Dining",
+    "materialType": "Stainless Steel and Copper",
+    "estimatedPriceINR": 799,
+    "reusabilityScore": 9,
+    "biodegradabilityScore": 2,
+    "carbonImpactScore": 5,
+    "ecoAlternatives": [
+      {
+        "name": "Terracotta Clay Water Bottle",
+        "material": "Terracotta Clay",
+        "estimatedPriceINR": 249,
+        "alternativeType": "budget",
+        "reason": "Highly affordable, naturally cools water through evaporation, completely biodegradable, and has an extremely low manufacturing carbon footprint."
+      },
+      {
+        "name": "Borosilicate Glass Bottle with Protective Sleeve",
+        "material": "Borosilicate Glass and Silicone",
+        "estimatedPriceINR": 499,
+        "alternativeType": "balanced",
+        "reason": "Provides a toxin-free, infinitely recyclable drinking experience with great durability at a mid-range price."
+      },
+      {
+        "name": "Handcrafted Natural Bamboo Water Bottle",
+        "material": "Organic Bamboo and Food-Grade Stainless Steel",
+        "estimatedPriceINR": 699,
+        "alternativeType": "eco",
+        "reason": "Utilizes highly renewable, biodegradable organic bamboo for the outer body, dramatically reducing the metal and plastic footprint while offering a premium, natural look."
+      }
+    ]
+  },
+  "215f2bf3d3f54a30525536c341f9d49d5ddecebb83cab515936271d31d2fdac5": {
+    "productName": "Stainless Steel Copper-Insulated Thermos Bottle",
+    "category": "Kitchen & Dining",
+    "materialType": "Stainless Steel and Copper",
+    "estimatedPriceINR": 750,
+    "reusabilityScore": 9,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Terracotta Clay Water Bottle",
+        "material": "Clay",
+        "estimatedPriceINR": 250,
+        "alternativeType": "budget",
+        "reason": "Extremely affordable, completely biodegradable, naturally cools water, and has an exceptionally low manufacturing carbon footprint."
+      },
+      {
+        "name": "Borosilicate Glass Water Bottle",
+        "material": "Borosilicate Glass",
+        "estimatedPriceINR": 450,
+        "alternativeType": "balanced",
+        "reason": "Provides a clean, chemical-free drinking experience, is infinitely recyclable, and offers a great balance of durability and eco-friendliness."
+      },
+      {
+        "name": "Natural Bamboo Water Bottle",
+        "material": "Bamboo",
+        "estimatedPriceINR": 650,
+        "alternativeType": "eco",
+        "reason": "Crafted from highly renewable, fast-growing natural bamboo. It is lightweight, biodegradable at the end of its lifecycle, and has a very low carbon footprint."
+      }
+    ]
+  },
+  "9d121e234233f3cba2573b9b742def1f590a2f81a4c5a48b6c4bdf52475922c1": {
+    "productName": "Milton Stainless Steel Insulated Water Bottle",
+    "category": "Water Bottles",
+    "materialType": "Stainless Steel",
+    "estimatedPriceINR": 750,
+    "reusabilityScore": 10,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Traditional Clay Terracotta Bottle",
+        "material": "Natural Clay",
+        "estimatedPriceINR": 250,
+        "alternativeType": "budget",
+        "reason": "Extremely affordable, 100% biodegradable, provides natural cooling, and is locally handcrafted in India."
+      },
+      {
+        "name": "Borosilicate Glass Water Bottle with Sleeve",
+        "material": "Borosilicate Glass and Silicone",
+        "estimatedPriceINR": 450,
+        "alternativeType": "balanced",
+        "reason": "Offers chemical-free purity, does not leach flavors, and has a lower initial carbon footprint to manufacture than metal while being highly recyclable."
+      },
+      {
+        "name": "Natural Bamboo Water Bottle",
+        "material": "Organic Bamboo and Stainless Steel",
+        "estimatedPriceINR": 950,
+        "alternativeType": "eco",
+        "reason": "Features a outer casing made of highly renewable organic bamboo which significantly reduces the overall raw metal usage and is highly sustainable."
+      }
+    ]
+  },
+  "a7159bfb3c1beb41206ce3bb49c60577a90c86aa8ed049558e4d5e0531788b53": {
+    "productName": "Single-use AAA Alkaline Batteries",
+    "category": "Electronics",
+    "materialType": "Alkaline (Zinc, Manganese Dioxide, Steel)",
+    "estimatedPriceINR": 40,
+    "reusabilityScore": 0,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Mercury-Free Zinc-Carbon AAA Batteries (Pack of 2)",
+        "material": "Zinc-Carbon",
+        "estimatedPriceINR": 20,
+        "alternativeType": "budget",
+        "reason": "An inexpensive, mercury-free option that reduces heavy metal toxicity in landfills compared to older battery designs, though still single-use."
+      },
+      {
+        "name": "NiMH Rechargeable AAA Batteries (Pack of 2)",
+        "material": "Nickel-Metal Hydride",
+        "estimatedPriceINR": 250,
+        "alternativeType": "balanced",
+        "reason": "Can be recharged up to 1000 times, drastically decreasing the volume of chemical waste and offering excellent long-term cost savings."
+      },
+      {
+        "name": "USB-C Rechargeable Li-ion AAA Batteries (Pack of 2)",
+        "material": "Lithium-ion with integrated circuit",
+        "estimatedPriceINR": 600,
+        "alternativeType": "eco",
+        "reason": "Conveniently rechargeable using a standard USB-C cable, eliminating the need for a proprietary charger and preventing thousands of single-use batteries from polluting the environment."
+      }
+    ]
+  },
+  "6ea2ce21c8db0b2cd30f1a3710b782e21356176ffb21da22865ca2b75f094b85": {
+    "productName": "Lead-Acid Car Battery",
+    "category": "Automotive Accessories",
+    "materialType": "Lead, Sulfuric Acid, and Polypropylene",
+    "estimatedPriceINR": 5200,
+    "reusabilityScore": 6,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Refurbished Lead-Acid Battery",
+        "material": "Recycled Lead and Plastic",
+        "estimatedPriceINR": 2800,
+        "alternativeType": "budget",
+        "reason": "Extends the lifecycle of existing battery components, reducing waste and the environmental demand for mining virgin lead."
+      },
+      {
+        "name": "Absorbent Glass Mat (AGM) Battery",
+        "material": "Lead, Glass Mat, Polypropylene",
+        "estimatedPriceINR": 8500,
+        "alternativeType": "balanced",
+        "reason": "Offers significantly longer service life and better durability than standard flooded batteries, reducing replacement frequency and chemical leakage hazards."
+      },
+      {
+        "name": "Lithium Iron Phosphate (LiFePO4) Battery",
+        "material": "Lithium Iron Phosphate, Aluminum, Plastic",
+        "estimatedPriceINR": 22000,
+        "alternativeType": "eco",
+        "reason": "Eliminates toxic heavy metals like lead entirely, lasts up to 10 years, and reduces overall vehicle weight to improve fuel efficiency."
+      }
+    ]
+  },
+  "aea70237f9b331e462604ea9b5be5e8f8cdade1578765e14b476aafd9ad80b24": {
+    "productName": "WWE Ryback Printed Synthetic Pencil Pouch",
+    "category": "Stationery",
+    "materialType": "Polyester and PVC",
+    "estimatedPriceINR": 120,
+    "reusabilityScore": 8,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Organic Cotton Canvas Pencil Pouch",
+        "material": "Organic Cotton Canvas",
+        "estimatedPriceINR": 90,
+        "alternativeType": "budget",
+        "reason": "An affordable and easily washable alternative made from natural cotton fibers, which are completely biodegradable."
+      },
+      {
+        "name": "Handmade Jute and Khadi Stationery Pouch",
+        "material": "Jute and Khadi Cotton",
+        "estimatedPriceINR": 160,
+        "alternativeType": "balanced",
+        "reason": "Provides a great balance of durability, aesthetics, and low environmental impact, while supporting local Indian weavers."
+      },
+      {
+        "name": "Premium Cork Leather Pencil Case",
+        "material": "Natural Cork",
+        "estimatedPriceINR": 450,
+        "alternativeType": "eco",
+        "reason": "Crafted from sustainably harvested cork oak bark. It is water-resistant, highly durable, elegant, and 100% biodegradable and vegan."
+      }
+    ]
+  },
+  "6467060bb2d8126edc37ff4aa5e2bd3c68eeff087ebaa5b813ef3d940d9d0550": {
+    "productName": "Semi-Rimless Metal Eyeglasses Frame",
+    "category": "Eyewear",
+    "materialType": "Metal and Acetate",
+    "estimatedPriceINR": 1800,
+    "reusabilityScore": 8,
+    "biodegradabilityScore": 2,
+    "carbonImpactScore": 5,
+    "ecoAlternatives": [
+      {
+        "name": "TR90 Flexible Half-Rim Frames",
+        "material": "TR90 Thermoplastic",
+        "estimatedPriceINR": 999,
+        "alternativeType": "budget",
+        "reason": "TR90 is an ultra-lightweight, highly durable, and flexible thermoplastic that lasts significantly longer than traditional plastics, reducing overall eyewear waste."
+      },
+      {
+        "name": "Bio-Acetate Optical Frames",
+        "material": "Bio-Acetate",
+        "estimatedPriceINR": 2800,
+        "alternativeType": "balanced",
+        "reason": "Made from wood pulp and cotton fibers, bio-acetate is biodegradable and relies on renewable resources instead of petroleum, offering a premium and sustainable choice."
+      },
+      {
+        "name": "Handcrafted Bamboo Eyeglasses",
+        "material": "FSC-Certified Bamboo",
+        "estimatedPriceINR": 4200,
+        "alternativeType": "eco",
+        "reason": "Crafted from highly renewable and biodegradable natural bamboo, these frames significantly lower the manufacturing carbon footprint compared to mined metals and synthetic plastics."
+      }
+    ]
+  },
+  "f443b3862ab41895c68a53756e45dca84cc02dd430969649665bff91e2f6811b": {
+    "productName": "Single-Use PET Plastic Water Bottle",
+    "category": "Beverage Containers",
+    "materialType": "PET Plastic",
+    "estimatedPriceINR": 20,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Reusable Glass Water Bottle",
+        "material": "Glass",
+        "estimatedPriceINR": 80,
+        "alternativeType": "budget",
+        "reason": "An affordable and highly recyclable alternative that prevents chemical leaching and eliminates single-use plastic waste."
+      },
+      {
+        "name": "Stainless Steel Water Bottle",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 250,
+        "alternativeType": "balanced",
+        "reason": "Extremely durable, lightweight, food-safe, and 100% recyclable. Offers a perfect balance of durability, cost, and eco-friendliness."
+      },
+      {
+        "name": "Pure Copper Water Bottle",
+        "material": "Copper",
+        "estimatedPriceINR": 650,
+        "alternativeType": "eco",
+        "reason": "A premium, long-lasting alternative offering traditional Ayurvedic health benefits, natural antimicrobial properties, and full recyclability."
+      }
+    ]
+  },
+  "656a9dcbd8004732eddc901ddb30feeaa27363c5d2182d448b34070122abb9ec": {
+    "productName": "Glass Spirit Bottle",
+    "category": "Packaging & Containers",
+    "materialType": "Glass",
+    "estimatedPriceINR": 60,
+    "reusabilityScore": 9,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 5,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Glass Bottle",
+        "material": "Post-Consumer Recycled (PCR) Glass",
+        "estimatedPriceINR": 45,
+        "alternativeType": "budget",
+        "reason": "Made from melted recycled glass which requires lower kiln temperatures, significantly reducing the energy and carbon emissions of production."
+      },
+      {
+        "name": "Stainless Steel Bottle",
+        "material": "Grade 304 Stainless Steel",
+        "estimatedPriceINR": 299,
+        "alternativeType": "balanced",
+        "reason": "Offers exceptional durability and infinite recyclability, eliminating the fragility issue of glass and preventing single-use container waste."
+      },
+      {
+        "name": "Terracotta Clay Bottle",
+        "material": "Natural Clay",
+        "estimatedPriceINR": 350,
+        "alternativeType": "eco",
+        "reason": "Handcrafted from locally sourced natural clay, this bottle is 100% biodegradable, chemically inert, and keeps liquids naturally cool without electricity."
+      }
+    ]
+  },
+  "55d14d43809dd5ad6eeabf7e73d76ba5daea0393e2c641ddc5adbeda2c986fc1": {
+    "productName": "Bamboo Toothbrush",
+    "category": "Personal Care",
+    "materialType": "Bamboo handle with Nylon bristles",
+    "estimatedPriceINR": 80,
+    "reusabilityScore": 3,
+    "biodegradabilityScore": 7,
+    "carbonImpactScore": 2,
+    "ecoAlternatives": [
+      {
+        "name": "Neem Wood Toothbrush",
+        "material": "Neem Wood",
+        "estimatedPriceINR": 50,
+        "alternativeType": "budget",
+        "reason": "An affordable, locally-sourced alternative made from neem wood, known for its natural antibacterial properties and native availability in India."
+      },
+      {
+        "name": "Bamboo Toothbrush with Replaceable Heads",
+        "material": "Bamboo handle and Bamboo-Viscose bristle heads",
+        "estimatedPriceINR": 250,
+        "alternativeType": "balanced",
+        "reason": "A mid-range option that allows you to reuse the main bamboo handle while replacing only the heads, minimizing waste over time."
+      },
+      {
+        "name": "Natural Miswak Sticks (Pack of 5)",
+        "material": "Salvadora Persica (Peelu) twig",
+        "estimatedPriceINR": 150,
+        "alternativeType": "eco",
+        "reason": "A premium, zero-waste traditional oral care option that is 100% biodegradable, requires no plastic packaging or toothpaste, and is completely chemical-free."
+      }
+    ]
+  },
+  "ada901bc5c748b22f346d3493acc7f65f1c73cd0d7997c6ca5a0ee7c8475c33d": {
+    "productName": "Plastic Round Hair Brush",
+    "category": "Personal Care Accessories",
+    "materialType": "Plastic",
+    "estimatedPriceINR": 199,
+    "reusabilityScore": 8,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Neem Wood Comb",
+        "material": "Neem Wood",
+        "estimatedPriceINR": 99,
+        "alternativeType": "budget",
+        "reason": "An extremely affordable, traditional Indian alternative that is completely biodegradable and has natural antibacterial properties beneficial for hair health."
+      },
+      {
+        "name": "Bamboo Paddle Hair Brush",
+        "material": "Bamboo and Natural Rubber",
+        "estimatedPriceINR": 299,
+        "alternativeType": "balanced",
+        "reason": "Made from highly renewable bamboo with natural rubber padding. It is durable, reduces static, and significantly lowers plastic waste."
+      },
+      {
+        "name": "Premium Beechwood Round Styling Brush",
+        "material": "Beechwood and Natural Bristles",
+        "estimatedPriceINR": 599,
+        "alternativeType": "eco",
+        "reason": "A premium, fully biodegradable round styling brush that mimics the functionality of a plastic roller brush without the heat-induced microplastic shedding."
+      }
+    ]
+  },
+  "a2526f6534705438c54361b758573daad6b249f0b5e9525f0c29df68a46361a0": {
+    "productName": "Vega Round Hair Brush",
+    "category": "Personal Care",
+    "materialType": "Plastic & Nylon",
+    "estimatedPriceINR": 250,
+    "reusabilityScore": 8,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Neem Wood Styling Comb",
+        "material": "Neem Wood",
+        "estimatedPriceINR": 130,
+        "alternativeType": "budget",
+        "reason": "An affordable, plastic-free alternative handcrafted from herbal neem wood that prevents static and is completely biodegradable."
+      },
+      {
+        "name": "Bamboo Round Hair Brush",
+        "material": "Bamboo handle with wooden bristles",
+        "estimatedPriceINR": 350,
+        "alternativeType": "balanced",
+        "reason": "A highly durable, mid-range round brush made of sustainable bamboo that reduces plastic waste while maintaining styling efficacy."
+      },
+      {
+        "name": "Premium FSC-Certified Beechwood Cushion Brush",
+        "material": "FSC-Certified Beechwood and natural boar bristles",
+        "estimatedPriceINR": 850,
+        "alternativeType": "eco",
+        "reason": "A high-end, completely natural styling brush sourced from sustainably managed forests with biodegradable bristles and excellent durability."
+      }
+    ]
+  },
+  "e54ba4b751576549e4130b438893e65d308a6e6d126e666948d17ad16a0b5b53": {
+    "productName": "Optimum Nutrition (ON) Micronised Creatine Powder",
+    "category": "Sports Supplements",
+    "materialType": "HDPE Plastic",
+    "estimatedPriceINR": 1299,
+    "reusabilityScore": 4,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 7,
+    "ecoAlternatives": [
+      {
+        "name": "Asitis Nutrition Creatine Monohydrate (Recyclable Pouch)",
+        "material": "Recyclable PE Pouch",
+        "estimatedPriceINR": 549,
+        "alternativeType": "budget",
+        "reason": "Uses thin flexible pouch packaging instead of rigid plastic tubs, reducing overall plastic volume and transportation carbon emissions by over 70%."
+      },
+      {
+        "name": "Naturaltein Creatine Monohydrate",
+        "material": "Recyclable Cardboard/Paper Canister",
+        "estimatedPriceINR": 899,
+        "alternativeType": "balanced",
+        "reason": "Packed in plastic-free, biodegradable cardboard canisters with a compostable inner lining, offering a highly sustainable mid-range option."
+      },
+      {
+        "name": "Zero-Waste Refillable Creatine in Glass Jar",
+        "material": "Glass Jar with Metal Lid",
+        "estimatedPriceINR": 1499,
+        "alternativeType": "eco",
+        "reason": "Packaged in an infinitely recyclable glass jar with a metal cap, eliminating plastic waste entirely and offering a container that can be reused for life."
+      }
+    ]
+  },
+  "225bca1ca8478fe6f7bae75c4533e9de9bdf23e3d95f4da6dddb1af235ec87eb": {
+    "productName": "Lead-Acid Inverter Battery (150Ah)",
+    "category": "Electrical & Electronics",
+    "materialType": "Lead, Sulfuric Acid, Polypropylene",
+    "estimatedPriceINR": 12500,
+    "reusabilityScore": 3,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Tubular Lead-Acid Battery",
+        "material": "Recycled Lead, Polypropylene",
+        "estimatedPriceINR": 8500,
+        "alternativeType": "budget",
+        "reason": "Uses certified 100% recycled lead, significantly reducing raw material mining impact, and is highly cost-effective under exchange-buyback programs."
+      },
+      {
+        "name": "Lithium Iron Phosphate (LiFePO4) Battery (12V 50Ah)",
+        "material": "Lithium Iron Phosphate, Copper, Aluminum",
+        "estimatedPriceINR": 18500,
+        "alternativeType": "balanced",
+        "reason": "Provides 3x the lifespan (3000+ cycles) of lead-acid with 90% depth of discharge, containing no highly toxic heavy metals like lead or cadmium."
+      },
+      {
+        "name": "Solar-Integrated Smart LiFePO4 Battery System",
+        "material": "Lithium Iron Phosphate, Smart BMS, Recyclable Alloy",
+        "estimatedPriceINR": 32000,
+        "alternativeType": "eco",
+        "reason": "A premium, ultra-durable storage solution with built-in solar MPPT tracking, maximizing clean energy usage with a lifespan of over 10 years and zero toxic runoff."
+      }
+    ]
+  },
+  "446f26a366a0c2bf2102a37d52e53faf2c7986b553a6ea286266d7f12d78f418": {
+    "productName": "Rubber Band Pack",
+    "category": "Stationery & Household Supplies",
+    "materialType": "Natural Rubber",
+    "estimatedPriceINR": 40,
+    "reusabilityScore": 6,
+    "biodegradabilityScore": 7,
+    "carbonImpactScore": 3,
+    "ecoAlternatives": [
+      {
+        "name": "Jute Twine (Sutli)",
+        "material": "Jute Fiber",
+        "estimatedPriceINR": 20,
+        "alternativeType": "budget",
+        "reason": "Extremely affordable, 100% biodegradable, and locally sourced in India. Excellent for bundling and tying items without stretching."
+      },
+      {
+        "name": "Reusable Silicone Bands",
+        "material": "Food-grade Silicone",
+        "estimatedPriceINR": 150,
+        "alternativeType": "balanced",
+        "reason": "Highly durable and heat-resistant bands that do not rot, dry out, or snap like traditional rubber bands, ensuring years of reuse."
+      },
+      {
+        "name": "Organic Cotton & Natural Latex Bands",
+        "material": "Organic Cotton and Plant-based Rubber",
+        "estimatedPriceINR": 299,
+        "alternativeType": "eco",
+        "reason": "Premium, plastic-free elastic bands made from certified organic cotton and natural rubber. Completely biodegradable and sustainably harvested."
+      }
+    ]
+  },
+  "dae6c9cae8267eb6f8c2ed41484236588e948a032fbbde21325aa4a31455a421": {
+    "productName": "Plastic Water Bottle ",
+    "category": "Beverage Container",
+    "materialType": "PET Plastic",
+    "estimatedPriceINR": 20.0,
+    "reusabilityScore": 2,
+    "biodegradabilityScore": 2,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Plastic Bottle",
+        "material": "RPET Plastic",
+        "estimatedPriceINR": 40.0,
+        "alternativeType": "budget",
+        "reason": "Affordable alternative made from recycled materials, reducing virgin plastic demand."
+      },
+      {
+        "name": "Glass Water Bottle",
+        "material": "Glass",
+        "estimatedPriceINR": 120.0,
+        "alternativeType": "balanced",
+        "reason": "Highly reusable, non-toxic, and infinitely recyclable at a moderate price."
+      },
+      {
+        "name": "Steel Water Bottle",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Ultimate durability and reuse lifespan; completely eliminates single-use bottle consumption."
+      }
+    ]
+  },
+  "c31b097559a05f97a3735c16a4996fb75c7397c9fcdc04cd257731b7bfb2484e": {
+    "productName": "Single-Use Plastic Carry Bag",
+    "category": "Packaging & Carrying",
+    "materialType": "Polyethylene (LDPE/HDPE)",
+    "estimatedPriceINR": 3,
+    "reusabilityScore": 2,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Kraft Paper Bag",
+        "material": "Recycled Kraft Paper",
+        "estimatedPriceINR": 5,
+        "alternativeType": "budget",
+        "reason": "Highly affordable, biodegradable, and easily recyclable, making it an excellent direct low-cost replacement for daily shopping."
+      },
+      {
+        "name": "Reusable Cotton Shopping Bag",
+        "material": "100% Cotton Canvas",
+        "estimatedPriceINR": 40,
+        "alternativeType": "balanced",
+        "reason": "Strikes a perfect balance between durability and price. It can be washed and reused hundreds of times, preventing thousands of plastic bags from entering landfills."
+      },
+      {
+        "name": "Premium Jute Shopping Bag",
+        "material": "Natural Jute Fiber",
+        "estimatedPriceINR": 120,
+        "alternativeType": "eco",
+        "reason": "Made from completely natural, biodegradable, and exceptionally strong jute fibers. It has a negligible carbon footprint and supports local Indian agriculture and artisans."
+      }
+    ]
+  },
+  "c63fe2a9f36031b8ea7dbc1f8875911cb9b48a65cb83831d12bb68a80eaa5a97": {
+    "productName": "Jute Shopping Bag ",
+    "category": "Shopping Bag",
+    "materialType": "LDPE Plastic",
+    "estimatedPriceINR": 5.0,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 7,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Paper Bag",
+        "material": "Recycled Kraft Paper",
+        "estimatedPriceINR": 10.0,
+        "alternativeType": "budget",
+        "reason": "Very cheap, biodegradable, and made from 100% recycled paper fibers."
+      },
+      {
+        "name": "Jute Shopping Bag",
+        "material": "Jute Fiber",
+        "estimatedPriceINR": 80.0,
+        "alternativeType": "balanced",
+        "reason": "Strong, natural plant fiber, reusable for years, and highly biodegradable."
+      },
+      {
+        "name": "Cotton Canvas Tote Bag",
+        "material": "Cotton Canvas",
+        "estimatedPriceINR": 150.0,
+        "alternativeType": "eco",
+        "reason": "Washable, aesthetic, premium durability, and reusable for a lifetime."
+      }
+    ]
+  },
+  "68529207576488adadca1e6abf5151c994ca364720fda706e279a81dd429f67f": {
+    "productName": "Generic Plastic Bottle",
+    "category": "Beverage Container",
+    "materialType": "PET Plastic",
+    "estimatedPriceINR": 20.0,
+    "reusabilityScore": 2,
+    "biodegradabilityScore": 2,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Plastic Bottle",
+        "material": "RPET Plastic",
+        "estimatedPriceINR": 40.0,
+        "alternativeType": "budget",
+        "reason": "Affordable alternative made from recycled materials, reducing virgin plastic demand."
+      },
+      {
+        "name": "Glass Water Bottle",
+        "material": "Glass",
+        "estimatedPriceINR": 120.0,
+        "alternativeType": "balanced",
+        "reason": "Highly reusable, non-toxic, and infinitely recyclable at a moderate price."
+      },
+      {
+        "name": "Steel Water Bottle",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Ultimate durability and reuse lifespan; completely eliminates single-use bottle consumption."
+      }
+    ]
+  },
+  "0259ae26727d0cdccc47bd3772294a97bd0c02c9507bf6556a108d47379141d3": {
+    "productName": "Rubber Band",
+    "category": "Stationery & Office Supplies",
+    "materialType": "Natural and Synthetic Rubber",
+    "estimatedPriceINR": 40,
+    "reusabilityScore": 6,
+    "biodegradabilityScore": 5,
+    "carbonImpactScore": 4,
+    "ecoAlternatives": [
+      {
+        "name": "Jute Twine (Sutli)",
+        "material": "Natural Jute Fiber",
+        "estimatedPriceINR": 25,
+        "alternativeType": "budget",
+        "reason": "An extremely affordable, traditional Indian packaging and binding material that is 100% biodegradable and compostable."
+      },
+      {
+        "name": "Reusable Silicone Bands",
+        "material": "Food-grade Silicone",
+        "estimatedPriceINR": 120,
+        "alternativeType": "balanced",
+        "reason": "Highly durable and heat-resistant bands that can be washed and reused indefinitely, preventing the waste of single-use elastics."
+      },
+      {
+        "name": "Organic Cotton & Plant Rubber Bands",
+        "material": "Organic Cotton and Natural Latex",
+        "estimatedPriceINR": 249,
+        "alternativeType": "eco",
+        "reason": "A premium, completely plastic-free and biodegradable alternative made from GOTS-certified organic cotton and natural rubber."
+      }
+    ]
+  },
+  "00389fbd02a6fc4903f64280ac4d17a1aba6a367b76ba78198a18b62a7dbec85": {
+    "productName": "Single-use Coffee Cup",
+    "category": "Food Service Tableware",
+    "materialType": "Polyethylene-coated Paper",
+    "estimatedPriceINR": 15.0,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 4,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Clay Kulhad Cup",
+        "material": "Natural Clay",
+        "estimatedPriceINR": 10.0,
+        "alternativeType": "budget",
+        "reason": "Extremely cheap, traditional, and 100% biodegradable clay cup."
+      },
+      {
+        "name": "Ceramic Mug",
+        "material": "Ceramic",
+        "estimatedPriceINR": 100.0,
+        "alternativeType": "balanced",
+        "reason": "Durable, reusable thousands of times, and perfect for office/home use."
+      },
+      {
+        "name": "Stainless Steel Tumbler",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Insulated, extremely long-lasting, and highly sustainable premium carry option."
+      }
+    ]
+  },
+  "1022405ae9b106ae5a016f7654464287e6ee6ebd7cace065df50ee13f6b8ea22": {
+    "productName": "Single-use Coffee Cup",
+    "category": "Food Service Tableware",
+    "materialType": "Polyethylene-coated Paper",
+    "estimatedPriceINR": 15.0,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 4,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Clay Kulhad Cup",
+        "material": "Natural Clay",
+        "estimatedPriceINR": 10.0,
+        "alternativeType": "budget",
+        "reason": "Extremely cheap, traditional, and 100% biodegradable clay cup."
+      },
+      {
+        "name": "Ceramic Mug",
+        "material": "Ceramic",
+        "estimatedPriceINR": 100.0,
+        "alternativeType": "balanced",
+        "reason": "Durable, reusable thousands of times, and perfect for office/home use."
+      },
+      {
+        "name": "Stainless Steel Tumbler",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Insulated, extremely long-lasting, and highly sustainable premium carry option."
+      }
+    ]
+  },
+  "787e8277a80e5e7f4e6d841c2f601714ac8b848869c17ba21505970ad263a79d": {
+    "productName": "Water Bottle ",
+    "category": "Beverage Container",
+    "materialType": "PET Plastic",
+    "estimatedPriceINR": 20.0,
+    "reusabilityScore": 2,
+    "biodegradabilityScore": 2,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Plastic Bottle",
+        "material": "RPET Plastic",
+        "estimatedPriceINR": 40.0,
+        "alternativeType": "budget",
+        "reason": "Affordable alternative made from recycled materials, reducing virgin plastic demand."
+      },
+      {
+        "name": "Glass Water Bottle",
+        "material": "Glass",
+        "estimatedPriceINR": 120.0,
+        "alternativeType": "balanced",
+        "reason": "Highly reusable, non-toxic, and infinitely recyclable at a moderate price."
+      },
+      {
+        "name": "Steel Water Bottle",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Ultimate durability and reuse lifespan; completely eliminates single-use bottle consumption."
+      }
+    ]
+  },
+  "b4a341776f824723b448893ed50e4c9b4b469be1959beb6c3bd69f2a2273539a": {
+    "productName": "Disposable Plastic Cutlery",
+    "category": "Tableware",
+    "materialType": "Polystyrene Plastic",
+    "estimatedPriceINR": 5.0,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Birchwood Disposable Spoon",
+        "material": "Birch Wood",
+        "estimatedPriceINR": 10.0,
+        "alternativeType": "budget",
+        "reason": "Compostable, chemical-free, and breaks down naturally in weeks."
+      },
+      {
+        "name": "Reusable Bamboo Spoon",
+        "material": "Natural Bamboo",
+        "estimatedPriceINR": 45.0,
+        "alternativeType": "balanced",
+        "reason": "Reusable, lightweight, biodegradable, and highly portable."
+      },
+      {
+        "name": "Stainless Steel Spoon Set",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 180.0,
+        "alternativeType": "eco",
+        "reason": "Dishwasher-safe, infinitely reusable, and extremely durable premium alternative."
+      }
+    ]
+  },
+  "618adbacbc10241b352641f57e0af5bb38de500ae953efd523103a9ba9ce269c": {
+    "productName": "Disposable Plastic Cutlery",
+    "category": "Tableware",
+    "materialType": "Polystyrene Plastic",
+    "estimatedPriceINR": 5.0,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Birchwood Disposable Spoon",
+        "material": "Birch Wood",
+        "estimatedPriceINR": 10.0,
+        "alternativeType": "budget",
+        "reason": "Compostable, chemical-free, and breaks down naturally in weeks."
+      },
+      {
+        "name": "Reusable Bamboo Spoon",
+        "material": "Natural Bamboo",
+        "estimatedPriceINR": 45.0,
+        "alternativeType": "balanced",
+        "reason": "Reusable, lightweight, biodegradable, and highly portable."
+      },
+      {
+        "name": "Stainless Steel Spoon Set",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 180.0,
+        "alternativeType": "eco",
+        "reason": "Dishwasher-safe, infinitely reusable, and extremely durable premium alternative."
+      }
+    ]
+  },
+  "2d12ed61dd06ba45b5f5e353c3abe0a3006caaaf0a3fd7acebe8d085be806d35": {
+    "productName": "Single-use Coffee Cup",
+    "category": "Food Service Tableware",
+    "materialType": "Polyethylene-coated Paper",
+    "estimatedPriceINR": 15.0,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 4,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Clay Kulhad Cup",
+        "material": "Natural Clay",
+        "estimatedPriceINR": 10.0,
+        "alternativeType": "budget",
+        "reason": "Extremely cheap, traditional, and 100% biodegradable clay cup."
+      },
+      {
+        "name": "Ceramic Mug",
+        "material": "Ceramic",
+        "estimatedPriceINR": 100.0,
+        "alternativeType": "balanced",
+        "reason": "Durable, reusable thousands of times, and perfect for office/home use."
+      },
+      {
+        "name": "Stainless Steel Tumbler",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Insulated, extremely long-lasting, and highly sustainable premium carry option."
+      }
+    ]
+  },
+  "bc2272c933b547c1c3e92bf3a9a39a2bbb3fa69a96cbb9cf5e5c2bb711b48c73": {
+    "productName": "Kurkure",
+    "category": "General Goods",
+    "materialType": "Mixed Synthetics",
+    "estimatedPriceINR": 100.0,
+    "reusabilityScore": 4,
+    "biodegradabilityScore": 2,
+    "carbonImpactScore": 5,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Kurkure",
+        "material": "Recycled / Organic Materials",
+        "estimatedPriceINR": 80.0,
+        "alternativeType": "budget",
+        "reason": "Affordable alternative made using sustainable, carbon-neutral manufacturing processes."
+      },
+      {
+        "name": "Eco-friendly Kurkure",
+        "material": "Recycled / Organic Materials",
+        "estimatedPriceINR": 150.0,
+        "alternativeType": "balanced",
+        "reason": "Balanced alternative offering high sustainability at a moderate price."
+      },
+      {
+        "name": "Premium Organic Kurkure",
+        "material": "Organic / Premium Restored",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Premium eco option focusing on maximum longevity and biological breakdown."
+      }
+    ]
+  },
+  "bf41ac535b0642bf899638e6b280f9aa94b933f3e2815988df89c2116ebd158f": {
+    "productName": "Generic Plastic Bottle",
+    "category": "Beverage Container",
+    "materialType": "PET Plastic",
+    "estimatedPriceINR": 20.0,
+    "reusabilityScore": 2,
+    "biodegradabilityScore": 2,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Plastic Bottle",
+        "material": "RPET Plastic",
+        "estimatedPriceINR": 40.0,
+        "alternativeType": "budget",
+        "reason": "Affordable alternative made from recycled materials, reducing virgin plastic demand."
+      },
+      {
+        "name": "Glass Water Bottle",
+        "material": "Glass",
+        "estimatedPriceINR": 120.0,
+        "alternativeType": "balanced",
+        "reason": "Highly reusable, non-toxic, and infinitely recyclable at a moderate price."
+      },
+      {
+        "name": "Steel Water Bottle",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Ultimate durability and reuse lifespan; completely eliminates single-use bottle consumption."
+      }
+    ]
+  },
+  "f564d89d5ad082446d5562238bf4c228755ca4a0f3c9aee716908ce0e2fe6143": {
+    "productName": "Single-use Coffee Cup",
+    "category": "Food Service Tableware",
+    "materialType": "Polyethylene-coated Paper",
+    "estimatedPriceINR": 15.0,
+    "reusabilityScore": 1,
+    "biodegradabilityScore": 4,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Clay Kulhad Cup",
+        "material": "Natural Clay",
+        "estimatedPriceINR": 10.0,
+        "alternativeType": "budget",
+        "reason": "Extremely cheap, traditional, and 100% biodegradable clay cup."
+      },
+      {
+        "name": "Ceramic Mug",
+        "material": "Ceramic",
+        "estimatedPriceINR": 100.0,
+        "alternativeType": "balanced",
+        "reason": "Durable, reusable thousands of times, and perfect for office/home use."
+      },
+      {
+        "name": "Stainless Steel Tumbler",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Insulated, extremely long-lasting, and highly sustainable premium carry option."
+      }
+    ]
+  },
+  "9a17c36a81f6686f2e4d36ccd3d1b9394dc769e5fab946c20b85f22e3c09ce16": {
+    "productName": "Hemp Shopping Bag with Wooden Buttons",
+    "category": "Shopping Bag",
+    "materialType": "Hemp fabric, Wood (buttons)",
+    "estimatedPriceINR": 650,
+    "reusabilityScore": 9,
+    "biodegradabilityScore": 10,
+    "carbonImpactScore": 1,
+    "ecoAlternatives": [
+      {
+        "name": "Jute Shopping Bag",
+        "material": "Jute",
+        "estimatedPriceINR": 200,
+        "alternativeType": "budget",
+        "reason": "Jute is a natural, rapidly renewable, and fully biodegradable fiber widely cultivated in India, offering a very affordable and sustainable option."
+      },
+      {
+        "name": "Organic Cotton Tote Bag",
+        "material": "Organic Cotton",
+        "estimatedPriceINR": 450,
+        "alternativeType": "balanced",
+        "reason": "Organic cotton is durable, soft, and produced without harmful pesticides, offering a good balance between eco-friendliness, quality, and a mid-range price point."
+      },
+      {
+        "name": "Upcycled Denim Tote Bag",
+        "material": "Upcycled Denim (Cotton)",
+        "estimatedPriceINR": 750,
+        "alternativeType": "eco",
+        "reason": "This alternative repurposes existing textile waste (denim), significantly reducing demand for virgin materials and diverting waste from landfills, promoting circularity."
+      }
+    ]
+  },
+  "424f6cf924043b1b1c3d55f63b9813ee34cae9cc862a47051577c5ff96d22795": {
+    "productName": "Printed Plastic TPU Phone Case",
+    "category": "Mobile Accessories",
+    "materialType": "Thermoplastic Polyurethane (TPU) and Polycarbonate",
+    "estimatedPriceINR": 399,
+    "reusabilityScore": 8,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Compostable Wheat Straw Phone Case",
+        "material": "Wheat Straw and Bioplastic",
+        "estimatedPriceINR": 299,
+        "alternativeType": "budget",
+        "reason": "An affordable, lightweight option made from agricultural waste that completely composts back into the earth."
+      },
+      {
+        "name": "Natural Cork Phone Case",
+        "material": "Sustainably Harvested Cork and Recycled Polymer",
+        "estimatedPriceINR": 799,
+        "alternativeType": "balanced",
+        "reason": "Strikes a great balance of durability, natural grip, and water resistance using renewable cork oak bark."
+      },
+      {
+        "name": "Premium Biodegradable Bamboo Phone Case",
+        "material": "100% Natural Bamboo and Organic Resin",
+        "estimatedPriceINR": 1299,
+        "alternativeType": "eco",
+        "reason": "High-end protection crafted from fast-growing bamboo, featuring low carbon manufacturing and zero synthetic plastic content."
+      }
+    ]
+  },
+  "5967448135b524f260ed9015a3aad0e0e9feeef339d9d8e380397f99e3842887": {
+    "productName": "Single-Use PET Plastic Water Bottle",
+    "category": "Beverage Container",
+    "materialType": "PET (Polyethylene Terephthalate) Plastic",
+    "estimatedPriceINR": 20,
+    "reusabilityScore": 4,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 9,
+    "ecoAlternatives": [
+      {
+        "name": "Copper Water Bottle",
+        "material": "Copper",
+        "estimatedPriceINR": 550,
+        "alternativeType": "balanced",
+        "reason": "Durable, reusable for many years, and recyclable. It's also traditionally believed to offer health benefits and is a popular choice in India for its eco-friendly attributes and aesthetic."
+      },
+      {
+        "name": "Borosilicate Glass Water Bottle with Silicone Sleeve",
+        "material": "Borosilicate Glass, Silicone",
+        "estimatedPriceINR": 800,
+        "alternativeType": "eco",
+        "reason": "Made from inert, non-leaching borosilicate glass, offering a pure drinking experience. Highly durable, endlessly reusable, and infinitely recyclable. The silicone sleeve adds protection and grip."
+      }
+    ]
+  },
+  "e89343e70787ceed10b4ca2004e2a82edd1a3633fe9b175bd45a43f31f4868eb": {
+    "productName": "Smartphone",
+    "category": "Electronics",
+    "materialType": "Plastic, Glass, Metal (Aluminum/Steel), Electronic Components, Lithium-ion Battery",
+    "estimatedPriceINR": 65000,
+    "reusabilityScore": 7,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 9,
+    "ecoAlternatives": [
+      {
+        "name": "Refurbished Mid-range Smartphone",
+        "material": "Existing smartphone components (recycled, repurposed)",
+        "estimatedPriceINR": 15000,
+        "alternativeType": "budget",
+        "reason": "Extends the product lifecycle of an existing device, significantly reduces demand for new manufacturing, and conserves resources compared to buying new."
+      },
+      {
+        "name": "New Smartphone (Known for Repairability/Longevity)",
+        "material": "Standard smartphone materials (plastic, glass, metal, electronics)",
+        "estimatedPriceINR": 35000,
+        "alternativeType": "balanced",
+        "reason": "Prioritizes durable designs, longer software support, and potential for easier repairs, encouraging extended usage and reducing frequent upgrades. Many brands now offer trade-in/recycling programs."
+      },
+      {
+        "name": "Premium Smartphone (Sustainable Brand Focus)",
+        "material": "Incorporates significant recycled materials (e.g., aluminum, plastics), standard electronics",
+        "estimatedPriceINR": 75000,
+        "alternativeType": "eco",
+        "reason": "Manufactured by brands committed to sustainability, using recycled materials, renewable energy in production, and offering robust end-of-life recycling and trade-in programs, aiming for reduced overall environmental footprint."
+      }
+    ]
+  },
+  "712f4d6823372c72a24f9cec6bbf83e8ae16c212cf5766c4666017cb6d929a0b": {
+    "productName": "Apple AirPods Pro Charging Case (for AirPods Pro 2nd Gen)",
+    "category": "Consumer Electronics",
+    "materialType": "Plastic, Electronic Components, Lithium-ion Battery, Metals",
+    "estimatedPriceINR": 25900,
+    "reusabilityScore": 4,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "boAt Airdopes 131",
+        "material": "Plastic, Electronic Components, Lithium-ion Battery",
+        "estimatedPriceINR": 1299,
+        "alternativeType": "budget",
+        "reason": "An affordable alternative providing basic true wireless functionality at a significantly lower cost, making it accessible to a wider audience, though still primarily made of plastic."
+      },
+      {
+        "name": "Nothing Ear (2)",
+        "material": "Recycled and Virgin Plastics, Electronic Components, Lithium-ion Battery",
+        "estimatedPriceINR": 10999,
+        "alternativeType": "balanced",
+        "reason": "Offers a premium audio experience with good features at a mid-range price. The company emphasizes some use of recycled plastics in its manufacturing, offering a better balance of quality and environmental consideration than budget options."
+      },
+      {
+        "name": "Fairphone Fairbuds",
+        "material": "Recycled Plastics, Ethically Sourced Materials, Modular Components",
+        "estimatedPriceINR": 18000,
+        "alternativeType": "eco",
+        "reason": "Designed for maximum repairability and longevity with user-replaceable batteries and modular components, significantly extending product lifespan and reducing e-waste. Utilizes a high percentage of recycled plastics and ethically sourced materials, aligning with a strong sustainability ethos."
+      }
+    ]
+  },
+  "449f0e3829d7171f5ccab982c32027a0e384b0c7c14f0eaa44cef7c5c9fc29a0": {
+    "productName": "Britannia NutriChoice Digestive Biscuits (Small Pack)",
+    "category": "Packaged Food",
+    "materialType": "Multi-layer Flexible Plastic Laminate",
+    "estimatedPriceINR": 5,
+    "reusabilityScore": 0,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 6,
+    "ecoAlternatives": [
+      {
+        "name": "Local Bakery Oats Biscuits in Paper Bag",
+        "material": "Paper and Whole Wheat",
+        "estimatedPriceINR": 10,
+        "alternativeType": "budget",
+        "reason": "Buying loose biscuits from local bakeries in simple paper bags completely eliminates the single-use plastic laminate waste."
+      },
+      {
+        "name": "Homemade Digestive Oats Cookies in Reusable Glass Jar",
+        "material": "Glass Jar and Organic Oats",
+        "estimatedPriceINR": 150,
+        "alternativeType": "balanced",
+        "reason": "Baking at home and storing in a glass jar offers a zero-waste lifestyle solution with reusable storage."
+      },
+      {
+        "name": "The Earth Story Organic Millet Cookies",
+        "material": "Cardboard Box and Compostable Inner Pouch",
+        "estimatedPriceINR": 120,
+        "alternativeType": "eco",
+        "reason": "Made from eco-friendly, water-efficient millets and packaged in 100% biodegradable/compostable materials."
+      }
+    ]
+  },
+  "182187918473cf7a9f5ffa445302f0a1c48770912ced37b662963a95304a0bad": {
+    "productName": "Britannia NutriChoice Arrowroot Biscuits",
+    "category": "Packaged Food",
+    "materialType": "Flexible multi-layer plastic film (BOPP/PET laminate) for packaging, wheat-based biscuits",
+    "estimatedPriceINR": 10,
+    "reusabilityScore": 0,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Loose Biscuits from Local Bakery",
+        "material": "Paper bag/wrapper, wheat-based biscuits",
+        "estimatedPriceINR": 7,
+        "alternativeType": "budget",
+        "reason": "Reduces plastic packaging waste by using minimal paper packaging or none if using own container. Often locally sourced, reducing transportation footprint."
+      },
+      {
+        "name": "Biscuits in Recyclable Cardboard Box",
+        "material": "Recyclable cardboard box, wheat-based biscuits",
+        "estimatedPriceINR": 35,
+        "alternativeType": "balanced",
+        "reason": "Cardboard is widely recyclable in India, significantly reducing landfill waste compared to multi-layer plastic film. Balances convenience with better environmental impact."
+      },
+      {
+        "name": "Homemade Ragi/Oatmeal Cookies",
+        "material": "Natural ingredients (ragi flour, oats, jaggery, etc.), no packaging for consumption",
+        "estimatedPriceINR": 80,
+        "alternativeType": "eco",
+        "reason": "Eliminates all packaging waste. Allows for control over ingredients (e.g., organic, locally sourced), minimizing processing and transportation impact, leading to the lowest carbon footprint."
+      }
+    ]
+  },
+  "060c17fd53c315ef4f97a6160a0f44e2dedf8f74f9cccd758fcb4a359ba9d60d": {
+    "productName": "Bottled Water (Single-Use Plastic Bottle)",
+    "category": "Beverages",
+    "materialType": "PET Plastic",
+    "estimatedPriceINR": 20,
+    "reusabilityScore": 2,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Basic Reusable Plastic Water Bottle",
+        "material": "BPA-free Plastic (e.g., PP or Tritan)",
+        "estimatedPriceINR": 80,
+        "alternativeType": "budget",
+        "reason": "An affordable, low-cost option that drastically reduces reliance on single-use plastic bottles, offering multiple uses."
+      },
+      {
+        "name": "Stainless Steel Water Bottle",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 350,
+        "alternativeType": "balanced",
+        "reason": "A durable, long-lasting, and hygienic option that is reusable for many years and fully recyclable, providing a great balance of cost and environmental benefits."
+      },
+      {
+        "name": "Copper Water Bottle",
+        "material": "Copper",
+        "estimatedPriceINR": 800,
+        "alternativeType": "eco",
+        "reason": "A premium and highly sustainable choice known for its durability, natural antimicrobial properties, and cultural significance, offering a very long lifespan and full recyclability."
+      }
+    ]
+  },
+  "9e037c60e5764165bff43df5fb18629586381c254710c8d672d4f5195f934228": {
+    "productName": "Disposable PET Plastic Water Bottle",
+    "category": "Beverage Container",
+    "materialType": "PET (Polyethylene Terephthalate) Plastic",
+    "estimatedPriceINR": 20,
+    "reusabilityScore": 2,
+    "biodegradabilityScore": 0,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Reusable PP Plastic Water Bottle (BPA-free)",
+        "material": "Polypropylene (PP) Plastic",
+        "estimatedPriceINR": 150,
+        "alternativeType": "budget",
+        "reason": "An affordable, durable, and reusable plastic bottle option that minimizes single-use waste, made from a safer plastic than PET."
+      },
+      {
+        "name": "Stainless Steel Water Bottle",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 400,
+        "alternativeType": "balanced",
+        "reason": "Highly durable, safe, and endlessly reusable, offering a great balance of cost-effectiveness and significant environmental benefits over disposable bottles."
+      },
+      {
+        "name": "Copper Water Bottle",
+        "material": "Copper",
+        "estimatedPriceINR": 700,
+        "alternativeType": "eco",
+        "reason": "A premium, completely plastic-free, and highly sustainable option known for its durability, traditional health benefits, and minimal long-term environmental footprint."
+      }
+    ]
+  },
+  "a720b6d1149c8450d80c50bdf6fb10b81ead4ecfa7b13067470dd2cb67a5c618": {
+    "productName": "Custom Printed Smartphone Back Cover",
+    "category": "Mobile Accessories",
+    "materialType": "Thermoplastic Polyurethane (TPU) with ink print",
+    "estimatedPriceINR": 349,
+    "reusabilityScore": 7,
+    "biodegradabilityScore": 1,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Basic Clear TPU Smartphone Cover",
+        "material": "Thermoplastic Polyurethane (TPU)",
+        "estimatedPriceINR": 249,
+        "alternativeType": "budget",
+        "reason": "Lower cost due to simpler production processes and minimal ink usage, slightly reducing the environmental footprint compared to a heavily printed cover, while still providing basic protection."
+      },
+      {
+        "name": "Plant-Based Biodegradable Smartphone Cover",
+        "material": "Compostable Bio-Plastic (e.g., PLA/PBAT blend)",
+        "estimatedPriceINR": 699,
+        "alternativeType": "balanced",
+        "reason": "Made from renewable resources like corn starch, this alternative has a lower carbon footprint during production and is designed to compost in industrial facilities, offering a significantly better end-of-life solution than traditional plastics."
+      },
+      {
+        "name": "Premium Cork and Recycled Wood Fiber Composite Smartphone Cover",
+        "material": "Cork and Recycled Wood Fiber Composite",
+        "estimatedPriceINR": 1299,
+        "alternativeType": "eco",
+        "reason": "Utilizes natural, sustainably harvested cork and recycled wood fibers, leading to a much lower environmental impact. It is largely biodegradable, reduces reliance on virgin plastics, and often supports eco-conscious manufacturing practices."
+      }
+    ]
+  },
+  "3bd01cfac4f225f52d6fcd2cf4a630084240153d4b39945c1b51b29def9159bd": {
+    "productName": "Generic Plastic Bottle",
+    "category": "Beverage Container",
+    "materialType": "PET Plastic",
+    "estimatedPriceINR": 20.0,
+    "reusabilityScore": 2,
+    "biodegradabilityScore": 2,
+    "carbonImpactScore": 8,
+    "ecoAlternatives": [
+      {
+        "name": "Recycled Plastic Bottle",
+        "material": "RPET Plastic",
+        "estimatedPriceINR": 40.0,
+        "alternativeType": "budget",
+        "reason": "Affordable alternative made from recycled materials, reducing virgin plastic demand."
+      },
+      {
+        "name": "Glass Water Bottle",
+        "material": "Glass",
+        "estimatedPriceINR": 120.0,
+        "alternativeType": "balanced",
+        "reason": "Highly reusable, non-toxic, and infinitely recyclable at a moderate price."
+      },
+      {
+        "name": "Steel Water Bottle",
+        "material": "Stainless Steel",
+        "estimatedPriceINR": 350.0,
+        "alternativeType": "eco",
+        "reason": "Ultimate durability and reuse lifespan; completely eliminates single-use bottle consumption."
+      }
+    ]
+  }
+}
